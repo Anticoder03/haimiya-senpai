@@ -1,0 +1,550 @@
+{
+  "manga": {
+    "title": "Haimiya-senpai is Scary but Cute",
+    "titleJapanese": "怪宮先輩は怖いけど可愛い",
+    "author": "Manga Horizon",
+    "description": "A heartwarming comedy about Haimiya-senpai, who looks intimidating but is actually incredibly cute and sweet. Follow the daily life and romantic comedy as the protagonist discovers the gap between her scary appearance and her adorable true nature.",
+    "genre": ["Romance", "Comedy", "School Life", "Slice of Life"],
+    "status": "Ongoing",
+    "coverImage": "/bg.jpg",
+    "totalChapters": 50,
+    "year": 2024
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "number": "001",
+      "title": "The Scary Senpai",
+      "titleJapanese": "怖い先輩",
+      "fileName": "[001] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-01-15",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 2,
+      "number": "002",
+      "title": "First Impression",
+      "titleJapanese": "第一印象",
+      "fileName": "[002] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-01-22",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 3,
+      "number": "003",
+      "title": "The Gap",
+      "titleJapanese": "ギャップ",
+      "fileName": "[003] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-01-29",
+      "pages": 45,
+      "read": false
+    },
+    {
+      "id": 4,
+      "number": "004",
+      "title": "Lunch Together",
+      "titleJapanese": "一緒に昼食",
+      "fileName": "[004] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-02-05",
+      "pages": 52,
+      "read": false
+    },
+    {
+      "id": 5,
+      "number": "005",
+      "title": "Hidden Smile",
+      "titleJapanese": "隠された笑顔",
+      "fileName": "[005] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-02-12",
+      "pages": 48,
+      "read": false
+    },
+    {
+      "id": 6,
+      "number": "006",
+      "title": "After School",
+      "titleJapanese": "放課後",
+      "fileName": "[006] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-02-19",
+      "pages": 50,
+      "read": false
+    },
+    {
+      "id": 7,
+      "number": "007",
+      "title": "Small Gift",
+      "titleJapanese": "小さな贈り物",
+      "fileName": "[007] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-02-26",
+      "pages": 44,
+      "read": false
+    },
+    {
+      "id": 8,
+      "number": "008",
+      "title": "Rainy Day",
+      "titleJapanese": "雨の日",
+      "fileName": "[008] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-03-04",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 8.5,
+      "number": "008.5",
+      "title": "Special: Umbrella Sharing",
+      "titleJapanese": "特別編: 相合い傘",
+      "fileName": "[008.5] Haimiya Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-03-11",
+      "pages": 20,
+      "read": false,
+      "special": true
+    },
+    {
+      "id": 9,
+      "number": "009",
+      "title": "Cultural Festival Prep",
+      "titleJapanese": "文化祭準備",
+      "fileName": "[009] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-03-18",
+      "pages": 46,
+      "read": false
+    },
+    {
+      "id": 9.5,
+      "number": "009.5",
+      "title": "Special: Festival Night",
+      "titleJapanese": "特別編: 祭りの夜",
+      "fileName": "[009.5] Haimiya Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-03-25",
+      "pages": 22,
+      "read": false,
+      "special": true
+    },
+    {
+      "id": 10,
+      "number": "010",
+      "title": "Cultural Festival",
+      "titleJapanese": "文化祭",
+      "fileName": "[010] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-04-01",
+      "pages": 60,
+      "read": false
+    },
+    {
+      "id": 11,
+      "number": "011",
+      "title": "Confession Practice",
+      "titleJapanese": "告白の練習",
+      "fileName": "[011] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-04-08",
+      "pages": 36,
+      "read": false
+    },
+    {
+      "id": 12,
+      "number": "012",
+      "title": "Summer Festival",
+      "titleJapanese": "夏祭り",
+      "fileName": "[012] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-04-15",
+      "pages": 44,
+      "read": false
+    },
+    {
+      "id": 13,
+      "number": "013",
+      "title": "Fireworks",
+      "titleJapanese": "花火",
+      "fileName": "[013] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-04-22",
+      "pages": 34,
+      "read": false
+    },
+    {
+      "id": 14,
+      "number": "014",
+      "title": "Yukata",
+      "titleJapanese": "浴衣",
+      "fileName": "[014] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-04-29",
+      "pages": 32,
+      "read": false
+    },
+    {
+      "id": 15,
+      "number": "015",
+      "title": "Goldfish Scooping",
+      "titleJapanese": "金魚すくい",
+      "fileName": "[015] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-05-06",
+      "pages": 35,
+      "read": false
+    },
+    {
+      "id": 16,
+      "number": "016",
+      "title": "Cotton Candy",
+      "titleJapanese": "綿菓子",
+      "fileName": "[016] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-05-13",
+      "pages": 36,
+      "read": false
+    },
+    {
+      "id": 17,
+      "number": "017",
+      "title": "Lost Child",
+      "titleJapanese": "迷子",
+      "fileName": "[017] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-05-20",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 18,
+      "number": "018",
+      "title": "The Promise",
+      "titleJapanese": "約束",
+      "fileName": "[018] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-05-27",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 19,
+      "number": "019",
+      "title": "Summer Vacation Start",
+      "titleJapanese": "夏休み開始",
+      "fileName": "[019] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-06-03",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 20,
+      "number": "020",
+      "title": "Beach Trip",
+      "titleJapanese": "海水浴",
+      "fileName": "[020] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-06-10",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 21,
+      "number": "021",
+      "title": "Watermelon Splitting",
+      "titleJapanese": "スイカ割り",
+      "fileName": "[021] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-06-17",
+      "pages": 41,
+      "read": false
+    },
+    {
+      "id": 22,
+      "number": "022",
+      "title": "Sunset Confession",
+      "titleJapanese": "夕焼けの告白",
+      "fileName": "[022] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-06-24",
+      "pages": 44,
+      "read": false
+    },
+    {
+      "id": 23,
+      "number": "023",
+      "title": "New Semester",
+      "titleJapanese": "新学期",
+      "fileName": "[023] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-07-01",
+      "pages": 36,
+      "read": false
+    },
+    {
+      "id": 24,
+      "number": "024",
+      "title": "Seat Change",
+      "titleJapanese": "席替え",
+      "fileName": "[024] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-07-08",
+      "pages": 34,
+      "read": false
+    },
+    {
+      "id": 25,
+      "number": "025",
+      "title": "Sports Festival",
+      "titleJapanese": "体育祭",
+      "fileName": "[025] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-07-15",
+      "pages": 58,
+      "read": false
+    },
+    {
+      "id": 25.5,
+      "number": "25.5",
+      "title": "Special: Relay Race",
+      "titleJapanese": "特別編: リレー",
+      "fileName": "[25.5] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-07-22",
+      "pages": 24,
+      "read": false,
+      "special": true
+    },
+    {
+      "id": 26,
+      "number": "026",
+      "title": "Autumn Leaves",
+      "titleJapanese": "紅葉",
+      "fileName": "[026] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-07-29",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 27,
+      "number": "027",
+      "title": "Halloween Party",
+      "titleJapanese": "ハロウィンパーティー",
+      "fileName": "[027] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-08-05",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 28,
+      "number": "028",
+      "title": "Costume Contest",
+      "titleJapanese": "仮装コンテスト",
+      "fileName": "[028] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-08-12",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 29.1,
+      "number": "29.1",
+      "title": "Special: Pumpkin Carving",
+      "titleJapanese": "特別編: カボチャ彫り",
+      "fileName": "[29.1] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-08-26",
+      "pages": 18,
+      "read": false,
+      "special": true
+    },
+    {
+      "id": 29.2,
+      "number": "29.2",
+      "title": "Special: Ghost Stories",
+      "titleJapanese": "特別編: 怪談",
+      "fileName": "[29.2] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-09-02",
+      "pages": 30,
+      "read": false,
+      "special": true
+    },
+    {
+      "id": 30,
+      "number": "030",
+      "title": "Winter Preparation",
+      "titleJapanese": "冬支度",
+      "fileName": "[030] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-09-09",
+      "pages": 48,
+      "read": false
+    },
+    {
+      "id": 31,
+      "number": "031",
+      "title": "First Snow",
+      "titleJapanese": "初雪",
+      "fileName": "[031] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-09-16",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 32,
+      "number": "032",
+      "title": "Snowball Fight",
+      "titleJapanese": "雪合戦",
+      "fileName": "[032] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-09-23",
+      "pages": 44,
+      "read": false
+    },
+    {
+      "id": 33,
+      "number": "033",
+      "title": "Christmas Eve",
+      "titleJapanese": "クリスマスイブ",
+      "fileName": "[033] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-09-30",
+      "pages": 50,
+      "read": false
+    },
+    {
+      "id": 34,
+      "number": "034",
+      "title": "Christmas Gift",
+      "titleJapanese": "クリスマスプレゼント",
+      "fileName": "[034] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-10-07",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 35,
+      "number": "035",
+      "title": "New Year's Shrine Visit",
+      "titleJapanese": "初詣",
+      "fileName": "[035] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-10-14",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 36,
+      "number": "036",
+      "title": "Lucky Charms",
+      "titleJapanese": "お守り",
+      "fileName": "[036] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-10-21",
+      "pages": 36,
+      "read": false
+    },
+    {
+      "id": 37,
+      "number": "037",
+      "title": "Valentine's Day",
+      "titleJapanese": "バレンタインデー",
+      "fileName": "[037] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-10-28",
+      "pages": 52,
+      "read": false
+    },
+    {
+      "id": 38,
+      "number": "038",
+      "title": "Homemade Chocolate",
+      "titleJapanese": "手作りチョコ",
+      "fileName": "[038] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-11-04",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 39,
+      "number": "039",
+      "title": "White Day",
+      "titleJapanese": "ホワイトデー",
+      "fileName": "[039] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-11-11",
+      "pages": 54,
+      "read": false
+    },
+    {
+      "id": 40,
+      "number": "040",
+      "title": "Return Gift",
+      "titleJapanese": "お返し",
+      "fileName": "[040] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-11-18",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 41,
+      "number": "041",
+      "title": "Spring Approaches",
+      "titleJapanese": "春の訪れ",
+      "fileName": "[041] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-11-25",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 42,
+      "number": "042",
+      "title": "Cherry Blossoms",
+      "titleJapanese": "桜",
+      "fileName": "[042] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-12-02",
+      "pages": 44,
+      "read": false
+    },
+    {
+      "id": 43,
+      "number": "043",
+      "title": "Hanami",
+      "titleJapanese": "花見",
+      "fileName": "[043] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-12-09",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 44,
+      "number": "044",
+      "title": "Graduation Ceremony",
+      "titleJapanese": "卒業式",
+      "fileName": "[044] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-12-16",
+      "pages": 60,
+      "read": false
+    },
+    {
+      "id": 45,
+      "number": "045",
+      "title": "Farewell",
+      "titleJapanese": "別れ",
+      "fileName": "[045] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-12-23",
+      "pages": 38,
+      "read": false
+    },
+    {
+      "id": 46,
+      "number": "046",
+      "title": "New Beginning",
+      "titleJapanese": "新しい始まり",
+      "fileName": "[046] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2024-12-30",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 47,
+      "number": "047",
+      "title": "University Life",
+      "titleJapanese": "大学生活",
+      "fileName": "[047] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2025-01-06",
+      "pages": 42,
+      "read": false
+    },
+    {
+      "id": 48,
+      "number": "048",
+      "title": "Club Activities",
+      "titleJapanese": "サークル活動",
+      "fileName": "[048] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2025-01-13",
+      "pages": 40,
+      "read": false
+    },
+    {
+      "id": 49,
+      "number": "049",
+      "title": "Future Dreams",
+      "titleJapanese": "未来の夢",
+      "fileName": "[049] Haimiya-Senpai is Scary but Cute @Manga_Horizon.pdf",
+      "date": "2025-01-20",
+      "pages": 36,
+      "read": false
+    }
+  ]
+}

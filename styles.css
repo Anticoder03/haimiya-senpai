@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap');
+
+:root {
+  --paper: #f7f1e7;
+  --paper-deep: #eee3d3;
+  --ink: #202a27;
+  --muted: #6f7770;
+  --line: rgba(32, 42, 39, 0.14);
+  --coral: #dc6d4b;
+  --coral-deep: #ba5437;
+  --sage: #9da997;
+  --white: #fffdf8;
+  --shadow: 0 14px 30px rgba(69, 54, 37, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: 'DM Sans', sans-serif;
+  background-image: radial-gradient(rgba(32, 42, 39, 0.06) 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(130deg, rgba(255,255,255,.4), transparent 42%);
+  z-index: -1;
+}
+
+.masthead, main, .footer { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.masthead {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 42px 0 74px;
+  border-bottom: 1px solid var(--line);
+}
+.brand-mark {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  color: var(--white);
+  background: var(--coral);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  transform: rotate(-8deg);
+  box-shadow: 5px 5px 0 var(--sage);
+}
+.brand-copy { margin-top: -4px; }
+.eyebrow, .section-kicker {
+  margin: 0 0 10px;
+  color: var(--coral-deep);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+h1, h2 { margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 500; line-height: .98; }
+h1 { font-size: clamp(28px, 4vw, 48px); letter-spacing: -.02em; }
+h1 em { color: var(--coral); font-style: normal; }
+.header-note { display: flex; align-items: center; gap: 8px; margin: 12px 0 0 auto; color: var(--muted); font-size: 12px; }
+.header-note__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sage); }
+
+.intro { display: flex; justify-content: space-between; gap: 48px; padding: 72px 0 54px; }
+h2 { font-size: clamp(42px, 6vw, 76px); letter-spacing: -.035em; }
+h2 span { color: var(--coral); }
+.intro-copy { max-width: 300px; align-self: flex-end; margin: 0 0 5px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 17px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.search-box { display: flex; align-items: center; width: min(390px, 100%); height: 42px; padding: 0 12px; border: 1px solid var(--line); border-radius: 4px; background: rgba(255,253,248,.65); }
+.search-icon { margin-right: 8px; color: var(--coral); font-family: Georgia, serif; font-size: 25px; line-height: 1; transform: rotate(-20deg); }
+.search-box input { width: 100%; border: 0; outline: 0; color: var(--ink); background: transparent; font: inherit; font-size: 13px; }
+.search-box kbd { padding: 3px 6px; border: 1px solid var(--line); border-radius: 3px; color: var(--muted); font-size: 11px; }
+.toolbar-actions { display: flex; align-items: center; gap: 24px; }
+.result-count { color: var(--muted); font-size: 12px; }
+.sort-control { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+.sort-control select { padding: 7px 25px 7px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--ink); background: transparent; font: inherit; font-size: 12px; }
+
+.pdf-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 28px 0 72px; }
+.pdf-card { display: flex; min-height: 180px; flex-direction: column; justify-content: space-between; padding: 18px; border: 1px solid var(--line); border-radius: 6px; background: rgba(255,253,248,.72); box-shadow: 0 0 0 rgba(69,54,37,0); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; animation: rise .45s both; }
+.pdf-card:hover { border-color: rgba(220,109,75,.6); box-shadow: var(--shadow); transform: translateY(-4px); }
+.pdf-card__number { color: var(--coral); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+.pdf-card__line { width: 100%; height: 1px; margin: 22px 0 14px; background: var(--line); }
+.pdf-card__title { max-width: 180px; margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 19px; font-weight: 500; line-height: 1.12; }
+.pdf-card__meta { margin: 7px 0 0; color: var(--muted); font-size: 11px; }
+.pdf-card__actions { display: flex; gap: 8px; margin-top: 18px; }
+.card-button { display: inline-flex; flex: 1; align-items: center; justify-content: center; min-height: 32px; border: 1px solid var(--ink); border-radius: 3px; color: var(--ink); background: transparent; font: inherit; font-size: 11px; font-weight: 600; text-decoration: none; transition: background .2s ease, color .2s ease; }
+.card-button:hover, .card-button--primary { color: var(--white); background: var(--ink); }
+.card-button--primary:hover { background: var(--coral-deep); border-color: var(--coral-deep); }
+.empty-state { padding: 50px 0 100px; color: var(--muted); text-align: center; }
+.footer { display: flex; align-items: center; gap: 14px; padding: 0 0 34px; color: var(--muted); font-size: 11px; }
+.footer-line { width: 36px; height: 1px; background: var(--coral); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 800px) {
+  .pdf-grid { grid-template-columns: repeat(3, 1fr); }
+  .masthead { padding-bottom: 55px; }
+}
+@media (max-width: 620px) {
+  .masthead, main, .footer { width: min(100% - 32px, 480px); }
+  .masthead { gap: 14px; padding-top: 26px; }
+  .header-note { display: none; }
+  .intro { display: block; padding: 52px 0 38px; }
+  .intro-copy { margin-top: 24px; }
+  .toolbar { align-items: stretch; flex-direction: column; }
+  .search-box { width: 100%; }
+  .toolbar-actions { justify-content: space-between; }
+  .pdf-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; padding-top: 20px; }
+  .pdf-card { min-height: 166px; padding: 14px; }
+  .pdf-card__title { font-size: 17px; }
+  .card-button { font-size: 10px; }
+  .footer { flex-wrap: wrap; padding-bottom: 24px; }
+}
