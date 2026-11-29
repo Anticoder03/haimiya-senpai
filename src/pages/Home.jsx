@@ -84,7 +84,7 @@ export default function Home() {
                   <div className="relative flex items-center justify-center h-full p-8">
                     <div className="text-center">
                       <div className="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-slate-blue to-deep-charcoal flex items-center justify-center shadow-card">
-                        <img src="/images/icon.png" alt="Haimiya-senpai" className="w-24 h-24 object-cover rounded-full" />
+                        <img src={`${import.meta.env.BASE_URL}images/icon.png`} alt="Haimiya-senpai" className="w-24 h-24 object-cover rounded-full" />
                       </div>
                       <h2 className="text-2xl md:text-3xl font-display font-medium text-deep-charcoal mb-2">
                         {manga.title}

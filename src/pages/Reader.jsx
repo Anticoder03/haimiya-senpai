@@ -6,7 +6,7 @@ import gsap from 'gsap'
 import * as pdfjsLib from 'pdfjs-dist'
 
 // Use the local worker file served from /public (no CDN dependency)
-pdfjsLib.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs'
+pdfjsLib.GlobalWorkerOptions.workerSrc = `${import.meta.env.BASE_URL}pdf.worker.min.mjs`
 
 import mangaData from '../data/chapters.json'
 
@@ -83,7 +83,7 @@ export default function Reader() {
     try {
       // encodeURI preserves @ [ ] etc.; encoding @ as %40 makes Vite's dev server
       // treat the request as a SPA route and return index.html instead of the PDF.
-      const response = await fetch(`/chapters/${encodeURI(fileName)}`)
+      const response = await fetch(`${import.meta.env.BASE_URL}chapters/${encodeURI(fileName)}`)
       if (!response.ok) throw new Error(`Failed to load chapter (HTTP ${response.status})`)
       const contentType = response.headers.get('content-type') || ''
       if (contentType.includes('text/html')) {

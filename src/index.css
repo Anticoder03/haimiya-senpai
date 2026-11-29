@@ -90,7 +90,7 @@
     position: fixed;
     inset: -2rem;
     z-index: -2;
-    background-image: url('/bg.png');
+    background-image: var(--site-bg, url('/bg.png'));
     background-position: center 35%;
     background-size: cover;
     background-repeat: no-repeat;
